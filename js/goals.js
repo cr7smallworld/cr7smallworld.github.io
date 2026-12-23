@@ -158,7 +158,7 @@
   $('gUpdated').textContent = (window.CR7_GOALS_UPDATED || '').replace(/-/g, '.');
   summary();
   fillSelects();
-  // goals.html?n=985 直接定位到这个球
+  // goals.html?n=992 直接定位到这个球
   const want = Number(new URLSearchParams(location.search).get('n'));
   if (want) { state.q = String(want); $('gSearch').value = String(want); }
   render();
